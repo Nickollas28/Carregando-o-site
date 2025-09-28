@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Animação de Carregamento</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f4f4f4;
+    }
+
+    .loader {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 8px solid transparent;
+      border-top: 8px solid #4facfe;
+      border-right: 8px solid #00f2fe;
+      animation: spin 1s linear infinite, colorchange 3s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes colorchange {
+      0%   { border-top-color: #4facfe; border-right-color: #00f2fe; }
+      50%  { border-top-color: #43e97b; border-right-color: #fa709a; }
+      100% { border-top-color: #4facfe; border-right-color: #00f2fe; }
+    }
+  </style>
+</head>
+<body>
+  <div class="loader"></div>
+</body>
+</html>
